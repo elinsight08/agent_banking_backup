@@ -1,0 +1,97 @@
+{
+ "app": "agency_banking",
+ "charts": [],
+ "content": "[{\"id\":\"vafY8qUFdB\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Agency Reports</span>\",\"col\":12}},{\"id\":\"HhtE8XQYfU\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Zesa Transaction Report\",\"col\":3}},{\"id\":\"wJUaDZ-Py_\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DSTV Transaction Report\",\"col\":3}},{\"id\":\"z6mzjQkfpr\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"School Fees Report\",\"col\":3}},{\"id\":\"gfcIMHdr3B\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"CBZ Transaction Report\",\"col\":3}},{\"id\":\"lIdIFkGwZk\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ZB Transaction Report\",\"col\":3}},{\"id\":\"_NSdkgeQQO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"USD Bank Statement\",\"col\":3}},{\"id\":\"HAkgukDXOG\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ZWIG Bank Statement\",\"col\":3}},{\"id\":\"qr4jS6Kwkj\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Bank and Cash Balances\",\"col\":3}}]",
+ "creation": "2025-10-13 18:57:34.533586",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "chart",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Agency Reports",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2025-10-22 15:59:51.733056",
+ "modified_by": "Administrator",
+ "module": "Agency Banking",
+ "name": "Agency Reports",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 72.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Bank and Cash Balances",
+   "link_to": "Cash At Branches",
+   "report_ref_doctype": "MTA Transactions",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Zesa Transaction Report",
+   "link_to": "Zesa",
+   "report_ref_doctype": "AB Transaction",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "USD Bank Statement",
+   "link_to": "USD Bank Statement",
+   "report_ref_doctype": "AB Transaction",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "DSTV Transaction Report",
+   "link_to": "DSTV",
+   "report_ref_doctype": "AB Transaction",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "ZWIG Bank Statement",
+   "link_to": "ZWIG Bank Statement",
+   "report_ref_doctype": "AB Transaction",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "School Fees Report",
+   "link_to": "School",
+   "report_ref_doctype": "AB Transaction",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "CBZ Transaction Report",
+   "link_to": "CBZ Report",
+   "report_ref_doctype": "AB Transaction",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "ZB Transaction Report",
+   "link_to": "ZB Report",
+   "report_ref_doctype": "AB Transaction",
+   "type": "Report"
+  }
+ ],
+ "title": "Agency Reports",
+ "type": "Workspace"
+}

@@ -1,0 +1,37 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2025-10-13 17:12:47.862532",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "letterhead": null,
+ "modified": "2025-10-13 17:12:47.862532",
+ "modified_by": "Administrator",
+ "module": "Agency Banking",
+ "name": "Zesa",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "AB Transaction",
+ "report_name": "Zesa",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Till Operator"
+  },
+  {
+   "role": "Super Admin"
+  },
+  {
+   "role": "Opening Bank Balance"
+  }
+ ],
+ "timeout": 0
+}
